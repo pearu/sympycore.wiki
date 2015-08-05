@@ -109,7 +109,7 @@ test case.
 
 # Results #
 
-![http://sympycore.googlecode.com/svn/misc/performance_history/sympy_performance_history.png](http://sympycore.googlecode.com/svn/misc/performance_history/sympy_performance_history.png)
+[https://github.com/pearu/sympycore/blob/misc/performance_history/sympy_performance_history.png](https://github.com/pearu/sympycore/blob/misc/performance_history/sympy_performance_history.png)
 
 All scripts to produce the above plot as well as computed data are available in http://sympycore.googlecode.com/svn/misc/performance_history/
 
